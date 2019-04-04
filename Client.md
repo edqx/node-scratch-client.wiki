@@ -2,11 +2,11 @@
 ```js
 new scratch.Client(options[, debug]);
 ```
-`options` (Object)
-* `username` (String)
-* `password` (String)
+`options` An object containing authentication information ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
+* `username` Username of the user to log into. ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+* `password` Password of the user to log into. ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 
-`debug` (Function)
+`debug` A function to pass debug logs into. (Unfinished) ([Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function))
 
 ## Example
 ```js
