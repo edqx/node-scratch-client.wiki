@@ -10,7 +10,7 @@
   * `bio` The "about me" section for the user ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 
 ## Methods
-* `getProjects(options)`
+### getProjects(options)
 > Get all projects shared by the user. Returns Promise<Array<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>>
 * options
   * limit ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
