@@ -65,4 +65,4 @@
     * Whether to fetch all users or not. This makes the limit and offset values redundant. Note that for users who are following alot of users, this can take a very, very long time.
 
 ### getMessageCount()
-> Get the amount of messages that the user has received. Returns Promise<[Object]> contains a count property
+> Get the amount of messages that the user has received. Returns Promise<[Object]> that contains a count property
