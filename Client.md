@@ -8,7 +8,6 @@ new scratch.Client(options[, debug]);
 
 `debug` (Function)
 
-***
 ## Example
 ```
 let scratch = require("node-scratch-client");
@@ -22,7 +21,6 @@ Client.login().then(session => {
   
 });
 ```
-***
 ## Properties
 * `Session` (Session)
 * `Auth` (Object)
@@ -30,6 +28,5 @@ Client.login().then(session => {
   * `password` (String)
 
 ## Methods
-***
 ### Login()
 > Log into a scratch account. Returns `Promise<Session>`
