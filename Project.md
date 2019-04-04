@@ -7,7 +7,7 @@
 * `public` Whether the project is public or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
 * `commentsAllowed` Whether comments are allowed on the project or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
 * `isPublished` Whether the project is shared or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
-* `Author` The author of the project ([IncompleteUser](https://github.com/mytopdog/node-scratch-client/wiki/IncompleteUser)) NOTE: The scratch endpoint does not return a full user object, thus the IncompleteUser was born.
+* `Author` The author of the project ([IncompleteUser](https://github.com/mytopdog/node-scratch-client/wiki/IncompleteUser)) NOTE: The scratch endpoint does not return a full user object, thus the IncompleteUser structure was born.
 * `createdTimestamp` When the project was created ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 * `lastModifiedTimestamp` When the project was last modified ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 * `sharedTimestamp` When the project was last shared ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
