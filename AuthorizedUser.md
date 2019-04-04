@@ -7,7 +7,7 @@
 * `email` The email for the user ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 
 ## Methods
-### getFollowingRecentStudioProjects(), getFollowingStudioActivity()
+### getFollowingRecentStudioProjects()
 > Get all recent projects from studios that the user is following. Returns Promise<Array<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>>
 
 ### getFollowingUserLoves()
