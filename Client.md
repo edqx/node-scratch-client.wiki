@@ -3,12 +3,12 @@
 new scratch.Client(options[, debug]);
 ```
 `options` (Object)
-* username
-* password
+* `username` (String)
+* `password` (String)
 
 `debug` (Function)
 
-
+***
 ### Example
 ```
 let scratch = require("node-scratch-client");
@@ -22,3 +22,9 @@ Client.login().then(session => {
   
 });
 ```
+***
+### Properties
+* `Session` (Session)
+* `Auth` (Object)
+* * `username` (String)
+* * `password` (String)
