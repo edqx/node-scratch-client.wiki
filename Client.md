@@ -1,9 +1,9 @@
-Syntax
+### Syntax
 ```
 new scratch.Client(options, debug);
 ```
 
-Example
+### Example
 ```
 let scratch = require("node-scratch-client");
 
