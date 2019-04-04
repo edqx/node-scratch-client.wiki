@@ -22,5 +22,12 @@
 
 
 ## Methods
-### Login()
-> Log into a scratch account. Returns Promise<[Session](https://github.com/mytopdog/node-scratch-client/wiki/Session)>
+### getRemixes(options)
+> Get all remixes of project. Returns Promise<Array<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>>
+* options
+  * limit ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * How many remixes to retrieve
+  * offset ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * Offset for remixes to retrieve
+  * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+    * Whether to fetch all remixes or not. This makes limit and offset useless. Note that for projects with a large amount of remixes, this can take a very, very long time.
