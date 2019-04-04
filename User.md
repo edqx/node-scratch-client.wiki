@@ -14,7 +14,7 @@
 > Get all projects shared by the user. Returns Promise<Array<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>>
 * options
   * limit ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
-    * How many projects to retrieve
+    * How many projects to retrieve (Max 40)
   * offset ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
     * Offset for projects to retrieve
   * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
