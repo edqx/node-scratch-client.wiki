@@ -23,9 +23,9 @@ Client.login().then(session => {
 ```
 ## Properties
 * `Session` A session object containing the account information.
-* `Auth` An object containing authentication information ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
-  * `username` The username of the user.
-  * `password` The password used to login to the user.
+* `Auth` An object containing authentication information ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
+  * `username` The username of the user. ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+  * `password` The password used to login to the user. ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 
 ## Methods
 ### Login()
