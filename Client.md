@@ -1,5 +1,5 @@
 ## Syntax
-```
+```js
 new scratch.Client(options[, debug]);
 ```
 `options` (Object)
@@ -9,7 +9,7 @@ new scratch.Client(options[, debug]);
 `debug` (Function)
 
 ## Example
-```
+```js
 let scratch = require("node-scratch-client");
 
 let Client = new scratch.Client({
