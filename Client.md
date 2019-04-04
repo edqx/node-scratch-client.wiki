@@ -8,6 +8,7 @@ new scratch.Client(options[, debug]);
 
 `debug` - function
 
+
 ### Example
 ```
 let scratch = require("node-scratch-client");
