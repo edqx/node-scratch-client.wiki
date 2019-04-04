@@ -22,10 +22,10 @@ Client.login().then(session => {
 });
 ```
 ## Properties
-* `Session` (Session)
-* `Auth` (Object)
-  * `username` (String)
-  * `password` (String)
+* `Session` A session object containing the account information.
+* `Auth` An object containing authentication information
+  * `username` The username of the user.
+  * `password` The password used to login to the user.
 
 ## Methods
 ### Login()
