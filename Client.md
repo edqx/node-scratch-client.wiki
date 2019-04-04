@@ -26,5 +26,5 @@ Client.login().then(session => {
 ### Properties
 * `Session` (Session)
 * `Auth` (Object)
- * `username` (String)
- * `password` (String)
+  * `username` (String)
+  * `password` (String)
