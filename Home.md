@@ -6,7 +6,7 @@ This package is a nodejs promise-based client to connect with the Scratch web an
 // Request the module with:
 const scratch = require("node-scratch-client");
 ```
-Scratch
+## Properties
 * `Client` 
   * See [Client](https://github.com/mytopdog/node-scratch-client/wiki/Client)
 
