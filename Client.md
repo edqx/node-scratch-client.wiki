@@ -1,4 +1,4 @@
-### Syntax
+## Syntax
 ```
 new scratch.Client(options[, debug]);
 ```
@@ -9,7 +9,7 @@ new scratch.Client(options[, debug]);
 `debug` (Function)
 
 ***
-### Example
+## Example
 ```
 let scratch = require("node-scratch-client");
 
@@ -23,8 +23,13 @@ Client.login().then(session => {
 });
 ```
 ***
-### Properties
+## Properties
 * `Session` (Session)
 * `Auth` (Object)
   * `username` (String)
   * `password` (String)
+
+## Methods
+***
+### Login()
+> Log into a scratch account. Returns `Promise<Session>`
