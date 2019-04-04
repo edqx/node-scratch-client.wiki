@@ -9,12 +9,15 @@ const scratch = require("node-scratch-client");
 Scratch
 * `Client` 
   * See [Client](https://github.com/mytopdog/node-scratch-client/wiki/Client)
+
 * `getProject(ProjectResolvable)`
   * ProjectResolvable
     * Project ID or [Project](https://github.com/mytopdog/node-scratch-client/wiki/Project) object.
   * Returns Promise<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
+
 * `getProjectCount()`
   * Returns Promise<[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)]>
+
 * `getUser(UserResolvable)`
   * UserResolvable
     * User ID or [User](https://github.com/mytopdog/node-scratch-client/wiki/User)
