@@ -13,8 +13,8 @@ new scratch.Client(options[, debug]);
 let scratch = require("node-scratch-client");
 
 let Client = new scratch.Client({
-  username: "",
-  password: ""
+  username: "griffpatch",
+  password: "SecurePassword1231231231323123123123123123123123123123123123"
 });
 
 Client.login().then(session => {
