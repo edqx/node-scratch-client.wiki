@@ -2,11 +2,11 @@
 ```
 new scratch.Client(options[, debug]);
 ```
-`options`
+`options` (Object)
 * username
 * password
 
-`debug` - function
+`debug` (Function)
 
 
 ### Example
