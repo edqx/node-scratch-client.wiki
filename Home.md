@@ -7,7 +7,8 @@ This package is a nodejs promise-based client to connect with the Scratch web an
 const scratch = require("node-scratch-client");
 ```
 Scratch
-* `Client` See [Client](https://github.com/mytopdog/node-scratch-client/wiki/Client)
+* `Client` 
+  * See [Client](https://github.com/mytopdog/node-scratch-client/wiki/Client)
 * `getProject(ProjectResolvable)`
   * ProjectResolvable
     * Project ID or [Project](https://github.com/mytopdog/node-scratch-client/wiki/Project) object.
