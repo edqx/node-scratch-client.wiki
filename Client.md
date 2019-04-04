@@ -29,4 +29,4 @@ Client.login().then(session => {
 
 ## Methods
 ### Login()
-> Log into a scratch account. Returns `Promise<[Session](https://github.com/mytopdog/node-scratch-client/wiki/Session)>`
+> Log into a scratch account. Returns Promise<[Session](https://github.com/mytopdog/node-scratch-client/wiki/Session)>
