@@ -30,4 +30,14 @@
   * offset ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
     * Offset for remixes to retrieve
   * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
-    * Whether to fetch all remixes or not. This makes limit and offset useless. Note that for projects with a large amount of remixes, this can take a very, very long time.
+    * Whether to fetch all remixes or not. This makes the limit and offset values redundant. Note that for projects with a large amount of remixes, this can take a very, very long time.
+
+### getStudios(options)
+> Get all studios that the project is in. Returns Promise<Array<[Studio](https://github.com/mytopdog/node-scratch-client/wiki/Studio)>>
+* options
+  * limit ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * How many studios to retrieve
+  * offset ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * Offset for studios to retrieve
+  * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+    * Whether to fetch all studios or not. This makes the limit and offset values redundant. Note that for projects that are in a large amount of studios, this can take a very, very long time.
