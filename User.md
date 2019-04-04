@@ -18,8 +18,18 @@
   * offset ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
     * Offset for projects to retrieve
   * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
-    * Whether to fetch all project or not. This makes the limit and offset values redundant. Note that for users with a large amount of projects, this can take a very, very long time.
+    * Whether to fetch all projects or not. This makes the limit and offset values redundant. Note that for users with a large amount of projects, this can take a very, very long time.
 
 ### getProject(ProjectResolvable)
 > Get a project shared by the user. Returns Promise<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
 * ProjectResolvable - Project ID or [Project](https://github.com/mytopdog/node-scratch-client/wiki/Project) object.
+
+### getCurating(options)
+> Get all studios that the user is curating. Returns Promise<Array<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Studio)>>
+* options
+  * limit ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * How many studios to retrieve
+  * offset ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * Offset for studios to retrieve
+  * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+    * Whether to fetch all studios or not. This makes the limit and offset values redundant. Note that for users who are curating a large amount of studios, this can take a very, very long time.
