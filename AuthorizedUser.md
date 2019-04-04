@@ -1,1 +1,1 @@
-...Extends [User](https://github.com/mytopdog/node-scratch-client/wiki/User)
+### ...Extends [User](https://github.com/mytopdog/node-scratch-client/wiki/User)
