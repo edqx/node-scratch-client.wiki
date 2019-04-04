@@ -12,5 +12,10 @@
 ## Methods
 * `getProjects(options)`
 > Get all projects shared by the user. Returns Promise<Array<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>>
-* `options`
-  * 
+* options
+  * limit ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * How many projects to retrieve
+  * offset ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+    * Offset for projects to retrieve
+  * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+    * Whether to fetch all project or not. This makes the limit and offset values redundant. Note that for users with a large amount of projects, this can take a very, very long time.
