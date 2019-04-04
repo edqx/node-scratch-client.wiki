@@ -1,7 +1,11 @@
 ### Syntax
 ```
-new scratch.Client(options, debug);
+new scratch.Client(options[, debug]);
 ```
+`options`
+* username
+* password
+`debug` - function
 
 ### Example
 ```
