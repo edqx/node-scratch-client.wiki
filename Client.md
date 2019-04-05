@@ -83,5 +83,6 @@ Client.getNews().then(news => {
 /*
 The latest scratch news: New Scratch Design Studio!
 Create a project about a day in the life of something! This can be an animal, an object, a sup
-erhero- anything you can imagine…*/
+erhero- anything you can imagine…
+*/
 ```
