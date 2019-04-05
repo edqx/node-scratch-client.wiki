@@ -208,3 +208,27 @@ Project.toggleCommenting().then(newProject => {
 Are comments allowed????????? - yes/nop???
 */
 ```
+### report(category, reason, image)
+> Report the project. NOTE: Authorisation required, i will also not be held responsible for any negative effects this has on your account. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+* category
+> Category to report the project for. ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+```js
+Project.report(8, "Offensive images inside the project.", "...").then(() => {
+  console.log("Making scratch a better place!"));
+});
+
+/*
+Making scratch a better place!
+*/
+```
+### getAllAssets()
+> Get all assets for the project. NOTE: Authorisation required, Not reccomended, further testing needed, only works for Scratch 3.0 projects. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[ScratchImageAsset](https://github.com/mytopdog/node-scratch-client/wiki/ScratchImageAsset), [ScratchSoundAsset](https://github.com/mytopdog/node-scratch-client/wiki/ScratchSoundAsset)>>
+```js
+Project.getAllAssets().then(assets => {
+  console.log(assets);
+});
+
+/*
+[ScratchImageAsset, ScratchImageAsset, ScratchImageAsset, ScratchSoundAsset, ScratchSoundAsset, ..]
+*/
+```
