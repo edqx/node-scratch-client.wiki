@@ -15,3 +15,9 @@ new Client(auth, debug)
 > An object containing authentication information ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
 * **username** The username that was used to login. ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 * **password** The password that was used to login ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+
+### debug
+> Function to log debug information. ([Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function))
+
+### session
+> The login session of the user in the client. ([Session](https://github.com/mytopdog/node-scratch-client/wiki/Session/))
