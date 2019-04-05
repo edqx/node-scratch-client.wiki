@@ -56,6 +56,8 @@ Client.getUser("WO997").then(user => {
 
 ### getNews()
 > Get current scratch news. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[News](https://github.com/mytopdog/node-scratch-client/wiki/News)>>
+```js
 Client.getNews().then(news => {
   console.log("The latest scratch news: " + news[0].title + "\n" + news[0].description);
 });
+```
