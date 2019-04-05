@@ -5,7 +5,17 @@ This package is a nodejs promise-based client to connect with the Scratch web an
 ```js
 // Import the module with:
 const scratch = require("node-scratch-client");
+
+const Client = new scratch.Client({
+  username: "griffpatch",
+  password: "SecurePassword1"
+});
+
+Client.login().then(() => {
+  Client.getProject(10128407).then(project => {
+    project.postComment("Turning off comments..");
+
+    project.turnOffCommenting();
+  });
+});
 ```
-## Properties
-* `Client` 
-  * See [Client](https://github.com/mytopdog/node-scratch-client/wiki/Client)
