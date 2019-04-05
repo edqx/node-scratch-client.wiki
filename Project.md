@@ -141,7 +141,7 @@ Project.getStudios({
 */
 ```
 ### getComments([options])
-> Get all studios that the project is in. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Comment](https://github.com/mytopdog/node-scratch-client/wiki/Comment)>>
+> Get all studios that the project is in. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[ProjectComment](https://github.com/mytopdog/node-scratch-client/wiki/ProjectComment)>>
 * **options**
   * fetchAll
   > Whether to fetch all comments or not NOTE: Can take a while if the project has alot of comments ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
@@ -157,7 +157,7 @@ Project.getComments({
 });
 
 /*
-[Comment, Comment, Comment, Comment, Comment, ...]
+[ProjectComment, ProjectComment, ProjectComment, ProjectComment, ProjectComment, ...]
 */
 ```
 ### postComment(content[, parent])
