@@ -47,9 +47,45 @@
 ## Methods
 ### love()
 > Add a love to the project on behalf of the authorised user. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
+```js
+Project.love().then(isLoved => {
+  console.log("Project is " + (isLoved ? "loved" : "not loved"));
+});
+
+/*
+Project is loved
+*/
+```
 ### unlove()
 > Remove a love for the project on behalf of the authorised user. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
+```js
+Project.unlove().then(isLoved => {
+  console.log("Project is " + (isLoved ? "loved" : "not loved"));
+});
+
+/*
+Project is not loved
+*/
+```
 ### favorite()
 > Add a favorite to the project on behalf of the authorised user. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
+```js
+Project.favorite().then(isFavorited => {
+  console.log("Project is " + (isFavorited ? "favorited" : "not favorited"));
+});
+
+/*
+Project is favorited
+*/
+```
 ### unfavorite()
 > Remove a favorite for the project on behalf of the authorised user. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
+```js
+Project.unfavorite().then(isFavorited => {
+  console.log("Project is " + (isFavorited ? "favorited" : "not favorited"));
+});
+
+/*
+Project is not favorited
+*/
+```
