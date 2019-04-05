@@ -21,3 +21,13 @@ new Client(auth, debug)
 
 ## Methods
 ### login
+> Create session and access token to make authorized requests. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+```js
+Client.login().then(() => {
+
+});
+```
+
+### getProject(project)
+> Get project from a project id. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
+* **Project** Project ID ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) or Project object ([Project](https://github.com/mytopdog/node-scratch-client/wiki/Project))
