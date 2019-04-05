@@ -21,3 +21,25 @@
 > The thumbnail of the project ([Image](https://github.com/mytopdog/node-scratch-client/wiki/Image))
 ### thumbnails
 > An array of different sizes of the thumbnail to use ([Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Image](https://github.com/mytopdog/node-scratch-client/wiki/Image)>)
+### createdTimestamp
+> When the project was created ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### lastModifiedTimestamp
+> When the project was last modified ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### sharedTimestamp
+> When the project was shared. `null` if never been shared ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### viewCount
+> The amount of views the project has ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### loveCount
+> The amount of loves the project has ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### favoriteCount
+> The amount of favorites the project has ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### commentCount
+> The amount of comments the project has ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### remixCount
+> The amount of remixes the project has ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### parent
+> The parent project if the project is a remix ([Project](https://github.com/mytopdog/node-scratch-client/wiki/Project))
+### root
+> The root project if the project is a remix ([Project](https://github.com/mytopdog/node-scratch-client/wiki/Project))
+### isRemix
+> Whether the project is a remix or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
