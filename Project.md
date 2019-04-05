@@ -89,3 +89,28 @@ Project.unfavorite().then(isFavorited => {
 Project is not favorited
 */
 ```
+### getScripts()
+> Get the inner JSON scripts in the project. If unshared, this method requires authorisation.  NOTE: Only works for projects made in Scratch 3.0. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)<ScratchScripts>>
+```js
+Project.getScripts().then(scripts => {
+  console.log(scripts);
+});
+
+/*
+...
+*/
+```
+### getRemixes(options = {})
+> Get all remixes for the projcet. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project/)>>
+* **options**
+  * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+  > NOTE: Can take a while if the project has alot of remixes 
+```js
+Project.getRemixes().then(scripts => {
+  console.log(scripts);
+});
+
+/*
+...
+*/
+```
