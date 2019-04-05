@@ -31,9 +31,19 @@ Client.login().then(() => {
 ### getProject(project)
 > Get project from a project id. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
 * **project** Project ID ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) or Project object ([Project](https://github.com/mytopdog/node-scratch-client/wiki/Project))
+```js
+Client.getProject(10128407).then(project => {
+  console.log("The project " + project.title + " was made by " + project.author.username);
+});
+```
 
 ### getProjectCount()
 > Get the amount of projects on scratch. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)>
+```js
+Client.getProjectCount().then(count => {
+  console.log("There are currently " + count + " projects on scratch");
+});
+```
 
 ### getUser(user)
 > Get user information from a username. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[User](https://github.com/mytopdog/node-scratch-client/wiki/User)>
