@@ -35,6 +35,10 @@ Client.login().then(() => {
 Client.getProject(10128407).then(project => {
   console.log("The project " + project.title + " was made by " + project.author.username);
 });
+
+/*
+The project Paper Minecraft v11.3 (Minecraft 2D) was made by griffpatch
+*/
 ```
 
 ### getProjectCount()
@@ -43,6 +47,10 @@ Client.getProject(10128407).then(project => {
 Client.getProjectCount().then(count => {
   console.log("There are currently " + count + " projects on scratch");
 });
+
+/*
+There are currently 40128703 projects on scratch
+*/
 ```
 
 ### getUser(user)
@@ -50,8 +58,19 @@ Client.getProjectCount().then(count => {
 * **user** User username ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) or User object ([Project](https://github.com/mytopdog/node-scratch-client/wiki/User))
 ```js
 Client.getUser("WO997").then(user => {
-  console.log("The user " + user.username + " is working on " + user.profile.status);
+  console.log("The user " + user.username + " is working on \n" + user.profile.status);
 });
+
+/*
+The user WO997 is working on
+Babylon.js, Android Studio
+and Hill Climb Racing 3 - last scratch project
+
+with @r2dav2 &@snow-cannon
+
+If you're interested in starting working with 3D
+https://scratch.mit.edu/projects/41231380/
+*/
 ```
 
 ### getNews()
@@ -60,4 +79,9 @@ Client.getUser("WO997").then(user => {
 Client.getNews().then(news => {
   console.log("The latest scratch news: " + news[0].title + "\n" + news[0].description);
 });
+
+/*
+The latest scratch news: New Scratch Design Studio!
+Create a project about a day in the life of something! This can be an animal, an object, a sup
+erhero- anything you can imagine…*/
 ```
