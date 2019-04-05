@@ -100,7 +100,7 @@ Project.getScripts().then(scripts => {
 ...
 */
 ```
-### getRemixes(options = {})
+### getRemixes([options])
 > Get all remixes for the projcet. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>>
 * **options**
   * fetchAll
@@ -120,7 +120,7 @@ Project.getRemixes({
 [Project, Project, Project, Project, Project, ...]
 */
 ```
-### getStudios(options = {})
+### getStudios([options])
 > Get all studios that the project is in. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Studio](https://github.com/mytopdog/node-scratch-client/wiki/Studio)>>
 * **options**
   * fetchAll
@@ -140,22 +140,7 @@ Project.getStudios({
 [Studio, Studio, Studio, Studio, Studio, ...]
 */
 ```
-### postComment(content, parent)
-> Post a comment to the project on behalf of the authorised user. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
-* **content**
-> The entire text to comment ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
-* **parent**
-> The parent id of the comment ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
-```js
-Project.postComment("Great project!").then(() => {
-  console.log("Posted comment!");
-});
-
-/*
-Posted comment!
-*/
-```
-### getComments(options = {})
+### getComments([options])
 > Get all studios that the project is in. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Comment](https://github.com/mytopdog/node-scratch-client/wiki/Comment)>>
 * **options**
   * fetchAll
@@ -173,6 +158,21 @@ Project.getComments({
 
 /*
 [Comment, Comment, Comment, Comment, Comment, ...]
+*/
+```
+### postComment(content[, parent])
+> Post a comment to the project on behalf of the authorised user. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+* **content**
+> The entire text to comment ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+* **parent**
+> The parent id of the comment ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+```js
+Project.postComment("Great project!").then(() => {
+  console.log("Posted comment!");
+});
+
+/*
+Posted comment!
 */
 ```
 ### turnOffCommenting()
