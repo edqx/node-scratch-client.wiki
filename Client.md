@@ -30,4 +30,14 @@ Client.login().then(() => {
 
 ### getProject(project)
 > Get project from a project id. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
-* **Project** Project ID ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) or Project object ([Project](https://github.com/mytopdog/node-scratch-client/wiki/Project))
+* **project** Project ID ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) or Project object ([Project](https://github.com/mytopdog/node-scratch-client/wiki/Project))
+
+### getProjectCount()
+> Get the amount of projects on scratch. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)>
+
+### getUser(user)
+> Get user information from a username. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[User](https://github.com/mytopdog/node-scratch-client/wiki/User)>
+* **user** User username ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) or User object ([Project](https://github.com/mytopdog/node-scratch-client/wiki/User))
+
+### getNews()
+> Get current scratch news. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[News](https://github.com/mytopdog/node-scratch-client/wiki/News)>>
