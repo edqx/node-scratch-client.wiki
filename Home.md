@@ -2,6 +2,7 @@ Welcome to the node-scratch-client wiki.
 
 This package is a nodejs promise-based client to connect with the Scratch web and cloud servers. This package is based off https://github.com/trumank/scratch-api which the developer has discontinued.
 
+Full project manipulation:
 ```js
 // Import the module with:
 const scratch = require("node-scratch-client");
@@ -23,6 +24,7 @@ Client.login().then(() => {
 });
 ```
 
+Cloud server connection:
 ```js
 const scratch = require("node-scratch-client");
 
