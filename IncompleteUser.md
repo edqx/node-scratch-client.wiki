@@ -12,4 +12,4 @@
 * **avatar**
 > Avatar of the user ([Image](https://github.com/mytopdog/node-scratch-client/wiki/Image))
 * **avatars**
-> Avatar of the user ([Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Image](https://github.com/mytopdog/node-scratch-client/wiki/Image)>)
+> Different sizes of the avatar ([Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Image](https://github.com/mytopdog/node-scratch-client/wiki/Image)>)
