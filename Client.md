@@ -48,6 +48,14 @@ Client.getProjectCount().then(count => {
 ### getUser(user)
 > Get user information from a username. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[User](https://github.com/mytopdog/node-scratch-client/wiki/User)>
 * **user** User username ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) or User object ([Project](https://github.com/mytopdog/node-scratch-client/wiki/User))
+```js
+Client.getUser("WO997").then(user => {
+  console.log("The user " + user.username + " is working on " + user.profile.status);
+});
+```
 
 ### getNews()
 > Get current scratch news. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[News](https://github.com/mytopdog/node-scratch-client/wiki/News)>>
+Client.getNews().then(news => {
+  console.log("The latest scratch news: " + news[0].title + "\n" + news[0].description);
+});
