@@ -1,0 +1,23 @@
+## Properties
+### id
+> The ID of the project ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### title
+> The title of the project ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### description
+> The "Notes and Credits" section of the project ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### instructions
+> The "Instructions" section of the project ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### visible
+> Whether the project is visible or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+### public
+> Whether the project is open to the public or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+### commentsAllowed
+> Whether comments are able to be posted or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+### isPublished
+> Whether the project is shared or not ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+### author
+> Who the author of the project is ([IncompleteUser](https://github.com/mytopdog/node-scratch-client/wiki/IncompleteUser))
+### thumbnail
+> The thumbnail of the project ([Image](https://github.com/mytopdog/node-scratch-client/wiki/Image))
+### thumbnails
+> An array of different sizes of the thumbnail to use ([Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Image](https://github.com/mytopdog/node-scratch-client/wiki/Image)>)
