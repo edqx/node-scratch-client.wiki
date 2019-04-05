@@ -8,8 +8,6 @@ new Client(auth, debug)
 * Debug Function to log debugging information to. ([Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function))
 
 ## Properties
-### _client
-> The client that initiated the object. ([Client](https://github.com/mytopdog/node-scratch-client/wiki/Client/))
 
 ### auth
 > An object containing authentication information ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
