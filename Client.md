@@ -21,3 +21,6 @@ new Client(auth, debug)
 
 ### session
 > The login session of the user in the client. ([Session](https://github.com/mytopdog/node-scratch-client/wiki/Session/))
+
+## Methods
+### login
