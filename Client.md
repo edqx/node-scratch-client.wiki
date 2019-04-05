@@ -1,4 +1,4 @@
-usage:
+### Usage:
 ```js
 new Client(auth, debug)
 ```
