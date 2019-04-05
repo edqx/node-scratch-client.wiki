@@ -8,7 +8,6 @@ new Client(auth, debug)
 * Debug Function to log debugging information to. ([Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function))
 
 ## Properties
-
 ### auth
 > An object containing authentication information ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
 * **username** The username that was used to login. ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
