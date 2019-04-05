@@ -197,3 +197,14 @@ Project.turnOnCommenting().then(newProject => {
 Are comments allowed????????? - yes
 */
 ```
+### toggleCommenting()
+> Toggle commenting for the project. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
+```js
+Project.toggleCommenting().then(newProject => {
+  console.log("Are comments allowed????????? - " + (newProject.commentsAllowed ? "yes" : "nop"));
+});
+
+/*
+Are comments allowed????????? - yes/nop???
+*/
+```
