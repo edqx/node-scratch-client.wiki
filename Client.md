@@ -9,9 +9,9 @@ new Client(auth, debug)
 
 ## Properties
 ### _client
-> The [Client](https://github.com/mytopdog/node-scratch-client/wiki/Client/) that initiated the object. ([Client](https://github.com/mytopdog/node-scratch-client/wiki/Client/))
+> The client that initiated the object. ([Client](https://github.com/mytopdog/node-scratch-client/wiki/Client/))
 
 ### auth
-> An [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) containing authentication information ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
+> An object containing authentication information ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
 * **username** The username that was used to login. ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 * **password** The password that was used to login ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
