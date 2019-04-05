@@ -101,20 +101,99 @@ Project.getScripts().then(scripts => {
 */
 ```
 ### getRemixes(options = {})
-> Get all remixes for the projcet. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project/)>>
+> Get all remixes for the projcet. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>>
 * **options**
   * fetchAll
   > Whether to fetch all remixes or not NOTE: Can take a while if the project has alot of remixes ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
   * limit
-  > Amount of remixes to return. NOTE: Max is 40, use offset to get more ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+  > Amount of remixes to return. Default 20. NOTE: Max is 40, use offset to get more ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
   * offset
-  > Offset of remixes to return ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+  > Offset of remixes to return. Default 0.  ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 ```js
-Project.getRemixes().then(scripts => {
-  console.log(scripts);
+Project.getRemixes({
+  fetchAll: true
+}).then(projects => {
+  console.log(projects);
 });
 
 /*
-...
+[Project, Project, Project, Project, Project, ...]
+*/
+```
+### getStudios(options = {})
+> Get all studios that the project is in. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Studio](https://github.com/mytopdog/node-scratch-client/wiki/Studio)>>
+* **options**
+  * fetchAll
+  > Whether to fetch all studios or not NOTE: Can take a while if the project is in alot of studios ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+  * limit
+  > Amount of studios to return. Default 20. NOTE: Max is 40, use offset to get more ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+  * offset
+  > Offset of studios to return. Default 0. ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+```js
+Project.getStudios({
+  fetchAll: true
+}).then(studios => {
+  console.log(studios);
+});
+
+/*
+[Studio, Studio, Studio, Studio, Studio, ...]
+*/
+```
+### postComment(content, parent)
+> Post a comment to the project on behalf of the authorised user. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+* **content**
+> The entire text to comment ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+* **parent**
+> The parent id of the comment ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+```js
+Project.postComment("Great project!").then(() => {
+  console.log("Posted comment!");
+});
+
+/*
+Posted comment!
+*/
+```
+### getComments(options = {})
+> Get all studios that the project is in. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Comment](https://github.com/mytopdog/node-scratch-client/wiki/Comment)>>
+* **options**
+  * fetchAll
+  > Whether to fetch all comments or not NOTE: Can take a while if the project has alot of comments ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+  * limit
+  > Amount of comments to return. Default 20. NOTE: Max is 40, use offset to get more ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+  * offset
+  > Offset of comments to return. Default 0. ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+```js
+Project.getComments({
+  fetchAll: true
+}).then(comments => {
+  console.log(comments);
+});
+
+/*
+[Comment, Comment, Comment, Comment, Comment, ...]
+*/
+```
+### turnOffCommenting()
+> Turn off commenting for the project. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
+```js
+Project.turnOffCommenting().then(newProject => {
+  console.log("Are comments allowed????????? - " + (newProject.commentsAllowed ? "yes" : "nop"));
+});
+
+/*
+Are comments allowed????????? - nop
+*/
+```
+### turnOnCommenting()
+> Turn on commenting for the project. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project)>
+```js
+Project.turnOnCommenting().then(newProject => {
+  console.log("Are comments allowed????????? - " + (newProject.commentsAllowed ? "yes" : "nop"));
+});
+
+/*
+Are comments allowed????????? - yes
 */
 ```
