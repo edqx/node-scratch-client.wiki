@@ -103,8 +103,12 @@ Project.getScripts().then(scripts => {
 ### getRemixes(options = {})
 > Get all remixes for the projcet. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Project](https://github.com/mytopdog/node-scratch-client/wiki/Project/)>>
 * **options**
-  * fetchAll ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
-  > NOTE: Can take a while if the project has alot of remixes 
+  * fetchAll
+  > Whether to fetch all remixes or not NOTE: Can take a while if the project has alot of remixes ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
+  * limit
+  > Amount of remixes to return. NOTE: Max is 40, use offset to get more ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+  * offset
+  > Offset of remixes to return ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 ```js
 Project.getRemixes().then(scripts => {
   console.log(scripts);
