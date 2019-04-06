@@ -209,7 +209,7 @@ Are comments allowed????????? - yes/nop???
 */
 ```
 ### report(category, reason, image)
-> Report the project. NOTE: Authorisation required, i will also not be held responsible for any negative effects this has on your account. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+> Report the project. NOTE: Authorisation required, I am not responsible for any negative impacts this has on your account. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
 * category
 > Category to report the project for. ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 ```js
