@@ -24,14 +24,14 @@
 ### delete()
 > Delete the message. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
 ```js
-Comment.delete().then(() => {
+ProjectComment.delete().then(() => {
   console.log("Making scratch a better place! Or not?");
 });
 ```
 ### report()
 > Report the message. NOTE: Authorisation required, I am not responsible for any negative impacts this has on your account. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
 ```js
-Comment.report().then(() => {
+ProjectComment.report().then(() => {
   console.log("Making scratch a better place!");
 });
 ```
@@ -40,7 +40,7 @@ Comment.report().then(() => {
 * **Content**
 > The content of the reply ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 ```js
-Comment.reply("Thank you!").then(() => {
+ProjectComment.reply("Thank you!").then(() => {
   console.log("Thanked " + Comment.author.username + "!");
 });
 ```
