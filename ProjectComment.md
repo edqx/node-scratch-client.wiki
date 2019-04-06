@@ -22,4 +22,25 @@
 
 ## Methods
 ### delete()
-> Delete the message. NOTE: Requires authorisation.
+> Delete the message. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+```js
+Comment.delete().then(() => {
+  console.log("Making scratch a better place! Or not?");
+});
+```
+### report()
+> Report the message. NOTE: Authorisation required, I am not responsible for any negative impacts this has on your account. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+```js
+Comment.report().then(() => {
+  console.log("Making scratch a better place!");
+});
+```
+### reply(content)
+> Reply to the message. NOTE: Authorisation required. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+* **Content**
+> The content of the reply ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+```js
+Comment.reply("Thank you!").then(() => {
+  console.log("Thanked " + Comment.author.username + "!");
+});
+```
