@@ -22,4 +22,4 @@
 
 ## Methods
 ### delete()
-> Delete the message. NOTE: 
+> Delete the message. NOTE: Requires authorisation.
