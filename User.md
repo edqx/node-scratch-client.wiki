@@ -139,10 +139,25 @@ User.getFollowing({
 > Get project by the user. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)>
 ```js
 User.getMessageCount().then(count => {
-  console.log("User has " + count + " messages");
+  console.log("User " + User.username + " has " + count + " messages");
 });
 
 /*
-User has 53781 messages
+User griffpatch has 53781 messages
+*/
+```
+### postComment(content[, parent])
+> Post a comment on the users profile NOTE: Authorisation required, uses old site-api endpoint, not recommended and is subject to change soon. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+* content
+> The content of the comment ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+* parent
+> Parent id of comment to reply to ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+```js
+User.postComment("Hi griffpatch!").then(() => {
+  console.log("griffpatch is happy");
+});
+
+/*
+griffpatch is happy
 */
 ```
