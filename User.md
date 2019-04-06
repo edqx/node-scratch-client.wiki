@@ -161,3 +161,17 @@ User.postComment("Hi griffpatch!").then(() => {
 griffpatch is happy
 */
 ```
+### report(field)
+> Report the account NOTE: Authorisation required, uses old site-api endpoint, not recommended and is subject to change soon, I'm not responsible for any negative impact this has on your account. Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<>
+* field
+> The field that is considered offensive ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+> Accepts "description", "working_on", "username", "aboutme", "workingon", "avatar", "name"
+```js
+User.report("username").then(() => {
+  console.log("User " + User.username + " has been reported");
+});
+
+/*
+User griffpatch has been reported
+*/
+```
